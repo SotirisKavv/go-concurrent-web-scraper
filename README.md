@@ -1,6 +1,10 @@
-# 🕷️ Concurrent Web Scraper (Go)
+# Concurrent Web Scraper — Worker pools and HTML parsing in Go
 
 A high-performance web scraper using Go's concurrency primitives to fetch and analyze multiple web pages simultaneously. Demonstrates advanced goroutine patterns, worker pools, and concurrent data processing.
+
+Quick links:
+- Entrypoint: `scraper.go`
+- URL samples: `urls/urls.txt`
 
 ---
 
@@ -42,7 +46,7 @@ This project demonstrates:
 
 ## 🛠️ Usage
 
-```sh
+```powershell
 # Scrape individual URLs
 go run scraper.go example.com golang.org github.com
 
@@ -56,5 +60,18 @@ go run scraper.go urls.txt
 ```
 
 ---
+
+## Folder map
+
+- `scraper.go`: Worker pool, HTTP fetch, HTML parsing
+- `urls/urls.txt`: Example URLs list
+
+
+## Next steps (ideas)
+
+- Respect robots.txt and rate limiting
+- Add output formats (CSV/JSON) for scraped metadata
+- Add retries with jitter and user‑agent rotation
+
 
 **Author:** IAmSotiris
