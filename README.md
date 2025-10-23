@@ -1,0 +1,60 @@
+# 🕷️ Concurrent Web Scraper (Go)
+
+A high-performance web scraper using Go's concurrency primitives to fetch and analyze multiple web pages simultaneously. Demonstrates advanced goroutine patterns, worker pools, and concurrent data processing.
+
+---
+
+## 🚀 What is this?
+
+A concurrent web scraper that extracts HTML titles from multiple URLs using worker pools and channels. Showcases Go's concurrency model with controlled parallelism, error handling, and efficient resource management.
+
+---
+
+## ✨ Features
+
+- **Concurrent Processing:** Worker pool pattern with configurable concurrency (5 workers)
+- **HTML Parsing:** Title extraction from web pages using `golang.org/x/net/html`
+- **Batch Processing:** Process URLs from command line or file input
+- **Retry Logic:** Exponential backoff for failed requests
+- **Resource Management:** Controlled goroutines and proper cleanup
+
+---
+
+## 🦄 Go Skills Demonstrated
+
+- **Worker Pool Pattern:** Fixed number of worker goroutines for controlled concurrency
+- **Channels:** Job distribution and result collection with buffered channels
+- **WaitGroups:** Synchronization of concurrent operations
+- **HTTP Clients:** Concurrent web requests with timeouts
+- **HTML Parsing:** DOM traversal and content extraction
+- **Error Handling:** Graceful failures and retry mechanisms
+
+---
+
+## 🎯 Learning Objectives
+
+This project demonstrates:
+- **Advanced Concurrency:** Worker pools and channel-based communication
+- **Performance Optimization:** Controlled parallelism for high-throughput processing
+- **Web Scraping:** HTTP client usage and HTML parsing techniques
+- **Resource Management:** Goroutine lifecycle and proper synchronization
+---
+
+## 🛠️ Usage
+
+```sh
+# Scrape individual URLs
+go run scraper.go example.com golang.org github.com
+
+# Scrape URLs from file (one URL per line)
+go run scraper.go urls.txt
+
+# Example output:
+# [+] https://golang.org - The Go Programming Language
+# [+] https://github.com - GitHub: Let's build from here
+# [-] https://invalid.url - dial tcp: lookup invalid.url: no such host
+```
+
+---
+
+**Author:** IAmSotiris
